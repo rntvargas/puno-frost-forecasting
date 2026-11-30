@@ -2,7 +2,7 @@
 
 ¿Se puede pronosticar una helada en una estación usando lo aprendido en otras? Evaluamos la temperatura mínima y la probabilidad de helada en **once estaciones de SENAMHI**, con observaciones desde enero de 2017 hasta el **29 de noviembre de 2026**.
 
-[Resultados por estación](results/station.csv) · [Guía de reproducción en inglés](docs/reproducibility.md) · [Versión 9.0 en Zenodo](https://doi.org/10.5281/zenodo.24665485)
+[Resultados por estación](results/station.csv) · [Guía de reproducción en inglés](docs/reproducibility.md) · [Versión 9.2 en Zenodo](https://doi.org/10.5281/zenodo.24671211)
 
 ![Mapa de las once estaciones de Puno y gráfico de cobertura del intervalo del 90 % de Ridge para la primera fecha futura. La cobertura va del 68,7 % en Mazocruz al 97,7 % en Puno.](docs/cobertura-estaciones.png)
 
@@ -40,8 +40,10 @@ python exhibits.py displays
 
 Para repetir la evaluación desde los registros originales, la guía detalla las descargas de SENAMHI, los requisitos de R y las comprobaciones de los 21 CSV. También incluye el comando para regenerar la figura de esta portada. [Guía técnica y diccionario de resultados](docs/reproducibility.md)
 
+Las tablas suplementarias S1–S122 incluyen los cuatro modelos por estación y año. Las figuras S1–S8 presentan la confiabilidad por temporada y umbral. El archivo de Zenodo incluye todas las figuras y tablas generadas, además de sus sumas de verificación. [Resultados por estación y año](results/site_year_all.csv) · [Resultados de invierno](results/site_year_JJA.csv)
+
 ## Citar esta versión
 
-Renato Quispe Vargas, Cinthya Yaneth Fonseca Lizarraga y Renzo Robiño Tito Chura (2026). *Forecasting frost and minimum temperature across stations in the Peruvian Altiplano: reproducibility archive*, v9.0. Universidad Nacional del Altiplano, Puno, Perú. [DOI del software en Zenodo](https://doi.org/10.5281/zenodo.24665485) · [Cita en formato CFF](CITATION.cff)
+Renato Quispe Vargas, Cinthya Yaneth Fonseca Lizarraga y Renzo Robiño Tito Chura (2026). *Forecasting frost and minimum temperature across stations in the Peruvian Altiplano: reproducibility archive*, v9.2. Universidad Nacional del Altiplano, Puno, Perú. [DOI del software en Zenodo](https://doi.org/10.5281/zenodo.24671211) · [Cita en formato CFF](CITATION.cff)
 
 El código y los resultados propios de los autores se publicaron bajo CC BY 4.0. Los registros meteorológicos originales se obtienen de SENAMHI bajo sus condiciones de uso. [Licencia CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Términos de SENAMHI](https://www.senamhi.gob.pe/?p=terminos-condiciones)

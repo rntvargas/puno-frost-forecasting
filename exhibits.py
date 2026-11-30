@@ -106,34 +106,6 @@ def station_figure(folder):
     dot(c,150,4,2.6,BRICK);text(c,157,1,"Persistence",8)
     c.save()
 
-TITLE="Forecasting frost and minimum temperature across stations in the Peruvian Altiplano"
-def graphical(folder):
-    # 50 by 60 mm at final publication size.
-    w,h=50*mm,60*mm
-    c=Canvas(str(folder/"graphical_abstract.pdf"),pagesize=(w,h),invariant=1)
-    yy=h-10
-    for t in simpleSplit(TITLE,"Helvetica-Bold",8.2,w-10):
-        text(c,5,yy,t,8.2,bold=True);yy-=9.2
-    yy-=4;text(c,5,yy,"Temperature error (RMSE, °C)",7.1)
-    v=pd.read_csv(R/"pooled.csv").query("window=='all'").set_index(["model","horizon_days"])
-    for j,dh in enumerate([1,3,5]):
-        y=yy-16-j*20
-        text(c,5,y-2,f"h={dh}",7.3)
-        for k,(m,color) in enumerate([("persistence",BRICK),("ridge",BLUE)]):
-            val=v.loc[(m,dh),"rmse"];py=y+4-6*k
-            c.setFillColor(rgb(color));c.rect(22,py,val*23,4.2,fill=1,stroke=0)
-            text(c,25+val*23,py-1,f"{val:.2f}",6.1)
-    y=yy-70
-    dot(c,8,y,2.1,BLUE);text(c,13,y-2,"Ridge",6.9)
-    dot(c,47,y,2.1,BRICK);text(c,52,y-2,"Persistence",6.9)
-    abstract="Across eleven stations, Ridge reduced error one, three and five observation dates ahead. Forecast intervals varied in reliability by site."
-    y-=12
-    for t in simpleSplit(abstract,"Helvetica",7.2,w-11):
-        text(c,5,y,t,7.2);y-=8.6
-    c.save()
-    (folder/"graphical_abstract.txt").write_text(TITLE+"\n\n"+abstract+"\n",encoding="utf8")
-
-
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
     ap.add_argument("destination",type=Path)
@@ -142,7 +114,10 @@ if __name__=="__main__":
     tables(folder)
     reliability(folder)
     station_figure(folder)
-    graphical(folder)
+    from transfer_abstract import render as render_abstract
+    from station_network import render as render_map
+    render_map(R,folder)
+    render_abstract(folder,pd.read_csv(R/"pooled.csv"))
     from supplement import generate
     generate(folder)
 

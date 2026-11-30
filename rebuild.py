@@ -48,7 +48,7 @@ def main():
     run(recent,"normalizar.py")
     run(recent,"validar.py")
     # Generate new summaries apart from the reference CSVs distributed with the repository.
-    for script in ["evaluate.py","audit.py","exhibits.py","diagnostics.py","supplement.py"]:
+    for script in ["evaluate.py","audit.py","exhibits.py","diagnostics.py","supplement.py","transfer_abstract.py","station_network.py"]:
         shutil.copyfile(ROOT/script,work/script)
     run(work,"evaluate.py",recent/"resultados/pronosticos_recientes.csv.gz")
     run(work,"audit.py",recent)

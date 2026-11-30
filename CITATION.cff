@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the versioned research software release."
+title: "Frost and minimum temperature forecasts across stations in Puno"
+version: "9.0"
+date-released: 2026-11-29
+type: software
+authors:
+  - given-names: Renato
+    affiliation: Universidad Nacional del Altiplano, Puno, Perú
+    family-names: Quispe Vargas
+    orcid: "https://orcid.org/0009-0005-2367-7852"
+  - given-names: Cinthya Yaneth
+    affiliation: Universidad Nacional del Altiplano, Puno, Perú
+    family-names: Fonseca Lizarraga
+  - given-names: Renzo Robiño
+    affiliation: Universidad Nacional del Altiplano, Puno, Perú
+    family-names: Tito Chura

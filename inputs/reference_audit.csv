@@ -1,0 +1,37 @@
+key,doi,bib_year,record_source,normalized_title_similarity,registered_years,registered_title
+torres,10.14569/ijacsa.2025.0160992,2025,archived Crossref response,1.0,2025,"Comparative Analysis of Statistical, Machine Learning, and Deep Learning Approaches for Frost Prediction in the Peruvian Altiplano"
+quispe,10.18271/ria.2026.849,2026,archived Crossref response,1.0,2026,"Predicción de heladas meteorológicas mediante modelos ensemble de aprendizaje automático con un enfoque multi-horizonte para la alerta agroclimática en el Altiplano de Puno, 2015-2024"
+saavedra,10.1016/j.agrformet.2017.02.019,2017,Crossref API,1.0,2017,Physical controls on frost events in the central Andes of Peru using in situ observations and energy flux models
+condori,10.1371/journal.pone.0081510,2014,archived Crossref response,1.0,2014,Managing Potato Biodiversity to Cope with Frost Risk in the High Andes: A Modeling Perspective
+cultivars,10.3389/fpls.2024.1358565,2024,Crossref API,1.0,2024,An international breeding project using a wild potato relative Solanum commersonii resulted in two new frost-tolerant native potato cultivars for the Andes and the Altiplano
+frostmap,10.1016/s0168-1923(99)00002-7,1999,Crossref API,1.0,1999,Frost risk mapping derived from satellite and surface data over the Bolivian Altiplano
+huerta,10.1038/s41597-023-02777-w,2023,archived Crossref response,1.0,2023,High-resolution grids of daily air temperature for Peru - the new PISCOt v1.2 dataset
+imfeld,10.1002/joc.6645,2021,archived Crossref response,1.0,2020/2021,A combined view on precipitation and temperature climatology and trends in the southern Andes of Peru
+hunziker,10.1002/joc.5037,2017,archived Crossref response,1.0,2017,"Identifying, attributing, and overcoming common data quality issues of manned station observations"
+era5land,10.5194/essd-13-4349-2021,2021,Crossref API,1.0,2021,ERA5-Land: a state-of-the-art global reanalysis dataset for land applications
+lira,10.3390/s22041486,2022,archived Crossref response,1.0,2022,A Graph Neural Network with Spatio-Temporal Attention for Multi-Sources Time Series Data: An Application to Frost Forecast
+talsma,10.3389/frai.2022.963781,2023,Crossref API,1.0,2023,Frost prediction using machine learning and deep neural network models
+rozante,10.1016/j.aiig.2023.10.001,2023,archived Crossref response,1.0,2023,Improved frost forecast using machine learning methods
+voting,10.3390/meteorology4010006,2025,Crossref API,1.0,2025,Machine Learning with Voting Committee for Frost Prediction
+lim,10.1016/j.ijforecast.2021.03.012,2021,Crossref API,1.0,2021,Temporal Fusion Transformers for interpretable multi-horizon time series forecasting
+roberts,10.1111/ecog.02881,2017,archived Crossref response,1.0,2017,"Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure"
+tashman,10.1016/s0169-2070(00)00065-0,2000,archived Crossref response,1.0,2000,Out-of-sample tests of forecasting accuracy: an analysis and review
+ploton,10.1038/s41467-020-18321-y,2020,archived Crossref response,1.0,2020,Spatial validation reveals poor predictive performance of large-scale ecological mapping models
+hoerl,10.1080/00401706.1970.10488634,1970,archived Crossref response,1.0,1970/2012,Ridge Regression: Biased Estimation for Nonorthogonal Problems
+wood,10.1080/01621459.2016.1195744,2017,Crossref API,1.0,2017,Generalized Additive Models for Gigadata: Modeling the U.K. Black Smoke Network Daily Data
+woodreml,10.1111/j.1467-9868.2010.00749.x,2011,Crossref API,1.0,2010/2011,Fast Stable Restricted Maximum Likelihood and Marginal Likelihood Estimation of Semiparametric Generalized Linear Models
+proper,10.1198/016214506000001437,2007,archived Crossref response,1.0,2007,"Strictly Proper Scoring Rules, Prediction, and Estimation"
+sharp,10.1111/j.1467-9868.2007.00587.x,2007,archived Crossref response,1.0,2007,"Probabilistic Forecasts, Calibration and Sharpness"
+reliability,10.1073/pnas.2016191118,2021,archived Crossref response,1.0,2021,Stable reliability diagrams for probabilistic classifiers
+brier,10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2,1950,archived Crossref response,1.0,1950,VERIFICATION OF FORECASTS EXPRESSED IN TERMS OF PROBABILITY
+hersbach,10.1175/1520-0434(2000)015<0559:dotcrp>2.0.co;2,2000,Crossref API,1.0,2000,Decomposition of the Continuous Ranked Probability Score for Ensemble Prediction Systems
+hamill,10.1175/1520-0434(1999)014<0155:htfenp>2.0.co;2,1999,Crossref API,1.0,1999,Hypothesis Tests for Evaluating Numerical Precipitation Forecasts
+kunsch,10.1214/aos/1176347265,1989,archived Crossref response,1.0,1989,The Jackknife and the Bootstrap for General Stationary Observations
+dilemma,10.1214/16-sts588,2017,Crossref API,1.0,2017,Forecaster’s Dilemma: Extreme Events and Forecast Evaluation
+userfocused,10.1175/waf-d-23-0201.1,2024,archived Crossref response,1.0,2024,A User-Focused Approach to Evaluating Probabilistic and Categorical Forecasts
+weighted,10.1175/waf-d-22-0161.1,2023,Crossref API,1.0,2023,Weighted Verification Tools to Evaluate Univariate and Multivariate Probabilistic Forecasts for High-Impact Weather Events
+guan,10.1175/mwr-d-21-0245.1,2022,Crossref API,1.0,2022,GEFSv12 Reforecast Dataset for Supporting Subseasonal and Hydrometeorological Applications
+emos,10.1175/mwr2904.1,2005,archived Crossref response,1.0,2005,Calibrated Probabilistic Forecasting Using Ensemble Model Output Statistics and Minimum CRPS Estimation
+senamhi,,,official non-DOI source,,,
+observatorio,,,official non-DOI source,,,
+boletinpuno,,,official non-DOI source,,,

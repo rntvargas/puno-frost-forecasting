@@ -1,0 +1,12 @@
+station,station_code,latitude,longitude,elevation_m,department,source
+Puno,000708,-15.84,-70.02,3825,PUNO,Torres-Cruz-2025
+Ayaviri,000776,-14.92,-70.59,3918,PUNO,Torres-Cruz-2025
+Lampa,000779,-15.35,-70.37,3872,PUNO,Torres-Cruz-2025
+Azangaro,000781,-14.89,-70.10,3859,PUNO,Torres-Cruz-2025
+Crucero_Alto,000803,-15.78,-70.92,4470,PUNO,Torres-Cruz-2025
+Cojata,000827,-15.02,-69.37,4320,PUNO,Torres-Cruz-2025
+Mazocruz,000878,-16.74,-69.72,3990,PUNO,Torres-Cruz-2025
+Juli,000880,-16.22,-69.45,3812,PUNO,Torres-Cruz-2025
+Yunguyo,000882,-16.25,-69.08,3826,PUNO,Torres-Cruz-2025
+Desaguadero,000883,-16.57,-69.04,3808,PUNO,Torres-Cruz-2025
+Crucero,007415,-14.35,-70.03,4130,PUNO,Torres-Cruz-2025

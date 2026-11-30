@@ -1,8 +1,8 @@
 # Reproducing the Puno frost forecasting study
 
-[Project overview in Spanish](../README.md) · [Archived software v9.0 on Zenodo](https://doi.org/10.5281/zenodo.24665485)
+[Project overview in Spanish](../README.md) · [Archived software v9.2 on Zenodo](https://doi.org/10.5281/zenodo.24671211)
 
-Version 9. This archive contains executable Python and R code and aggregate numerical results for eleven conventional SENAMHI stations. The later test runs from 1 January 2017 to 29 November 2026. All dates are observation labels. There are 29,954, 29,870 and 29,791 verified station–dates per model at leads of one, three and five future observation dates.
+Version 9.2. This archive contains executable Python and R code and aggregate numerical results for eleven conventional SENAMHI stations. The later test runs from 1 January 2017 to 29 November 2026. All dates are observation labels. There are 29,954, 29,870 and 29,791 verified station–dates per model at leads of one, three and five future observation dates.
 
 ## Rendering tables and figures from the included results
 
@@ -12,6 +12,8 @@ Use Python 3.12 and the packages in requirements.txt. From the root of the extra
     python exhibits.py displays
 
 The displays directory will contain all numerical LaTeX tables, vector figures, the graphical abstract and its caption. For the separate 600 dpi TIFF, install requirements-image.txt and run python export_graphical_tiff.py displays. To typeset the article, use the separate manuscript ZIP with pdfLaTeX and BibTeX. It includes the figures and tables already generated.
+
+The Zenodo release includes the rendered displays. Tables S1–S12 give station metrics, S13–S36 annual scores and S37–S102 joint station–year scores for both windows. S103–S104 contain the paired bootstrap, S105–S107 the residuals, S108–S119 the seasonal coverage and reliability, and S120–S122 the 2012 scale pilot. Figures S1–S8 compare occupied probability bins. To verify the exact bytes of the extracted release on a system with GNU coreutils, run `sha256sum -c SHA256SUMS` from the root before regenerating outputs.
 
 ### Render the station coverage figure in the README
 
@@ -75,7 +77,7 @@ SENAMHI retains rights over its source information under its [published terms, p
 
 Información recopilada y trabajada por el Servicio Nacional de Meteorología e Hidrología del Perú. Quienes utilizan estos datos asumen responsabilidad por su uso. The forecasts and study metrics are research outputs.
 
-The authors archived version 9.0 on Zenodo. Cite its version-specific DOI when using the code and numerical results. The authors released their original code and derived material under CC BY 4.0. [Version 9.0](https://doi.org/10.5281/zenodo.24665485) · [License](https://creativecommons.org/licenses/by/4.0/)
+The authors archived version 9.2 on Zenodo. Cite its version-specific DOI when using the code and numerical results. The authors released their original code and derived material under CC BY 4.0. [Version 9.2](https://doi.org/10.5281/zenodo.24671211) · [License](https://creativecommons.org/licenses/by/4.0/)
 
 
 ## Experimental settings

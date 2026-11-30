@@ -1,0 +1,12 @@
+station,legacy_id,current_id,latitude,longitude,elevation_m,delta_lat_vs_benchmark,delta_lon_vs_benchmark,delta_elev_vs_benchmark_m,official_station_record
+Puno,000708,100110,-15.82625,-70.01208,3825.0,0.013749999999999929,0.007919999999998595,0.0,https://servicios.senamhi.gob.pe/api/station/stations/100110
+Ayaviri,000776,114038,-14.8688,-70.5916,3941.0,0.05119999999999969,-0.001599999999996271,23.0,https://servicios.senamhi.gob.pe/api/station/stations/114038
+Lampa,000779,100081,-15.36109,-70.37415,3866.0,-0.011090000000001154,-0.004149999999995657,-6.0,https://servicios.senamhi.gob.pe/api/station/stations/100081
+Azangaro,000781,114041,-14.9172,-70.19046,3857.0,-0.02719999999999878,-0.09046000000000731,-2.0,https://servicios.senamhi.gob.pe/api/station/stations/114041
+Crucero_Alto,000803,115044,-15.7643,-70.9113,4521.0,0.015699999999998937,0.008700000000004593,51.0,https://servicios.senamhi.gob.pe/api/station/stations/115044
+Cojata,000827,115053,-15.0118,-69.3612,4347.0,0.00820000000000043,0.008800000000007913,27.0,https://servicios.senamhi.gob.pe/api/station/stations/115053
+Mazocruz,000878,116026,-16.73888,-69.71544,3980.0,0.0011199999999966792,0.004559999999997899,-10.0,https://servicios.senamhi.gob.pe/api/station/stations/116026
+Juli,000880,116061,-16.20378,-69.45992,3830.0,0.016220000000000567,-0.009919999999993934,18.0,https://servicios.senamhi.gob.pe/api/station/stations/116061
+Yunguyo,000882,116030,-16.30783,-69.07472,3888.0,-0.05782999999999916,0.005279999999999063,62.0,https://servicios.senamhi.gob.pe/api/station/stations/116030
+Desaguadero,000883,116060,-16.56327,-69.03682,3833.0,0.006730000000001013,0.0031800000000004047,25.0,https://servicios.senamhi.gob.pe/api/station/stations/116060
+Crucero,007415,114058,-14.36419,-70.02592,4128.0,-0.014190000000001035,0.00408000000000186,-2.0,https://servicios.senamhi.gob.pe/api/station/stations/114058
